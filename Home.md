@@ -17,6 +17,5 @@ Detach all traits from a material using:
 - `partType` (Optional) which tool part the traits should be removed from
 
 Dump information to the CraftTweaker log:
-`zentraits.TraitManager.dumpMats()`
-`zentraits.TraitManager.dumpTraits()`
-
+`/ct ztdumpmats`
+`/ct ztdumptraits`
