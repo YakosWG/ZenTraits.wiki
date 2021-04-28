@@ -9,3 +9,8 @@ Default TiC part types:
  - projectile
  - shaft
  - fletching
+
+Conarm:
+ - core
+ - trim
+ - plate
